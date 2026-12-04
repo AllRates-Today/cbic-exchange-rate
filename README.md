@@ -32,54 +32,54 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-20 by Central Board of Indirect Taxes and Customs (CBIC) — 44 rates. Updated 2026-11-23.</summary>
+<summary>Table as text: published 2026-12-04 by Central Board of Indirect Taxes and Customs (CBIC) — 44 rates. Updated 2026-12-04.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | INR | export | 24.65 |
-| AED | INR | import | 26.15 |
-| AUD | INR | export | 61.05 |
-| AUD | INR | import | 63.9 |
-| BHD | INR | export | 232.75 |
-| BHD | INR | import | 263.05 |
-| CAD | INR | export | 64.05 |
-| CAD | INR | import | 66.2 |
-| CHF | INR | export | 108.3 |
-| CHF | INR | import | 113 |
-| CNY | INR | export | 13.75 |
+| AED | INR | export | 24.55 |
+| AED | INR | import | 26.05 |
+| AUD | INR | export | 60.05 |
+| AUD | INR | import | 62.9 |
+| BHD | INR | export | 230.85 |
+| BHD | INR | import | 261.15 |
+| CAD | INR | export | 64 |
+| CAD | INR | import | 66.15 |
+| CHF | INR | export | 106.8 |
+| CHF | INR | import | 111.4 |
+| CNY | INR | export | 13.7 |
 | CNY | INR | import | 14.2 |
-| DKK | INR | export | 13.55 |
-| DKK | INR | import | 13.9 |
-| EUR | INR | export | 100.65 |
-| EUR | INR | import | 104.25 |
-| GBP | INR | export | 120.65 |
-| GBP | INR | import | 124.65 |
-| HKD | INR | export | 11.75 |
-| HKD | INR | import | 12.05 |
-| JPY | INR | export | 0.5745 |
-| JPY | INR | import | 0.593 |
-| KRW | INR | export | 0.068 |
+| DKK | INR | export | 13.25 |
+| DKK | INR | import | 13.6 |
+| EUR | INR | export | 98.7 |
+| EUR | INR | import | 102.25 |
+| GBP | INR | export | 118.45 |
+| GBP | INR | import | 122.35 |
+| HKD | INR | export | 11.7 |
+| HKD | INR | import | 12 |
+| JPY | INR | export | 0.568 |
+| JPY | INR | import | 0.586 |
+| KRW | INR | export | 0.0685 |
 | KRW | INR | import | 0.0725 |
-| KWD | INR | export | 290.1 |
-| KWD | INR | import | 308.6 |
-| NOK | INR | export | 9.5 |
-| NOK | INR | import | 9.7 |
-| NZD | INR | export | 50.05 |
-| NZD | INR | import | 52.7 |
-| QAR | INR | export | 23.95 |
-| QAR | INR | import | 27.4 |
-| SAR | INR | export | 23.5 |
-| SAR | INR | import | 26.45 |
-| SEK | INR | export | 9.05 |
-| SEK | INR | import | 9.3 |
-| SGD | INR | export | 71.1 |
-| SGD | INR | import | 73.55 |
-| TRY | INR | export | 1.8 |
+| KWD | INR | export | 289.5 |
+| KWD | INR | import | 308 |
+| NOK | INR | export | 9.3 |
+| NOK | INR | import | 9.55 |
+| NZD | INR | export | 48.85 |
+| NZD | INR | import | 51.45 |
+| QAR | INR | export | 23.75 |
+| QAR | INR | import | 27.15 |
+| SAR | INR | export | 23.35 |
+| SAR | INR | import | 26.2 |
+| SEK | INR | export | 8.85 |
+| SEK | INR | import | 9.05 |
+| SGD | INR | export | 70.45 |
+| SGD | INR | import | 72.9 |
+| TRY | INR | export | 1.75 |
 | TRY | INR | import | 1.9 |
-| USD | INR | export | 92.4 |
-| USD | INR | import | 94.1 |
-| ZAR | INR | export | 5.25 |
-| ZAR | INR | import | 5.55 |
+| USD | INR | export | 92 |
+| USD | INR | import | 93.7 |
+| ZAR | INR | export | 5.2 |
+| ZAR | INR | import | 5.5 |
 
 </details>
 
